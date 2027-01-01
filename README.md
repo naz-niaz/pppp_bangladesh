@@ -115,6 +115,7 @@
 ├── 🎵 PPPP Music
 ├── 🎥 PPPP Music Videos
 ├── 📷 PPPP Photos
+├── 🏞️ PPPP Pictures
 └── 📜 PPPP Lyrics
 
 📁 Resources
