@@ -7,6 +7,13 @@
     <priority>1.0</priority>
   </url>
 
+
+  <!-- 🏛️ Main -->
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/home.html</loc>
+    <priority>0.9</priority>
+  </url>
+
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/about.html</loc>
     <priority>0.9</priority>
@@ -27,7 +34,8 @@
     <priority>0.9</priority>
   </url>
 
-  <!-- 👥 Membership -->
+
+  <!-- 🤝 Get Involved -->
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/join.html</loc>
     <priority>0.8</priority>
@@ -50,8 +58,9 @@
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/chapters.html</loc>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
+
 
   <!-- 📰 News & Media -->
   <url>
@@ -71,18 +80,24 @@
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/gallery.html</loc>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/videos.html</loc>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/video.html</loc>
+    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/publications.html</loc>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
+
 
   <!-- 📱 Digital Services -->
   <url>
@@ -97,13 +112,14 @@
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/search.html</loc>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/newsletter.html</loc>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
+
 
   <!-- 🌐 Contact & Community -->
   <url>
@@ -113,23 +129,207 @@
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/social-media.html</loc>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/social.html</loc>
+    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/faq.html</loc>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/feedback.html</loc>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/complaint.html</loc>
+    <priority>0.8</priority>
+  </url>
+
+
+  <!-- 🕋 Community & Profiles -->
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/islam.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/islamic.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/bd.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/palestine.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/iran.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/hadi.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/badshah.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/begum.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/priyo.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/priyo-pro.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/apriyo.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/apriyo-pro.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/freedom.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/fighter.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+
+  <!-- 🎵 Media Library -->
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/music.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/photos.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/pictures.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/lyrics.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+
+  <!-- 📁 Resources -->
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/pdf.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/docx.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/xlsx.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/poster.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/banner.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/kotha.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/childhood.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/wallpaper.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/theme.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/gif.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/fingers.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/kingdom.html</loc>
+    <priority>0.7</priority>
+  </url>
+
+
+  <!-- 🎨 Brand -->
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/color.html</loc>
     <priority>0.6</priority>
   </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/letter.html</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/email.html</loc>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/notification.html</loc>
+    <priority>0.6</priority>
+  </url>
+
 
   <!-- 🔒 Legal -->
   <url>
@@ -154,13 +354,20 @@
 
   <url>
     <loc>https://naz-niaz.github.io/pppp_bangladesh/accessibility.html</loc>
+    <priority>0.6</priority>
+  </url>
+
+
+  <!-- ⚙️ Settings -->
+  <url>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/setting.html</loc>
     <priority>0.5</priority>
   </url>
 
-  <!-- ⚠️ System Pages -->
   <url>
-    <loc>https://naz-niaz.github.io/pppp_bangladesh/404.html</loc>
-    <priority>0.3</priority>
+    <loc>https://naz-niaz.github.io/pppp_bangladesh/settings.html</loc>
+    <priority>0.5</priority>
   </url>
+
 
 </urlset>
